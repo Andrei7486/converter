@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# Conda / venv
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# Models / data artifacts (uncomment if you don't want to commit them)
+# models/
+
+cat >> .gitignore << 'EOF'
+
+# Personal working files — not for submission
+01-ai-intro/car_sales.ipynb
+01-ai-intro/commands
+data/
+enviroment.yml
+README.md
+EOF
