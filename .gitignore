@@ -20,9 +20,9 @@ env/
 cat >> .gitignore << 'EOF'
 
 # Personal working files — not for submission
-01-ai-intro/car_sales.ipynb
-01-ai-intro/commands
-data/
+
+02_prediction/
 enviroment.yml
+commands
 README.md
 EOF
